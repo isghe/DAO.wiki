@@ -23,7 +23,7 @@ In the function it is checked that the voting deadline is over, the new curator 
 The first token holder calling that function for this proposal will automatically create the new DAO. In this process the current balance of the original DAO, as well the current balance of reward tokens (see white paper section 7) of the DAO and the total supply of DAO tokens are stored in the `splitData` section of the proposal and used to fairly split the DAO.
 After this process, the portion of the ether and the portion of the reward token belonging to the sender of the transaction are moved to the new DAO. Finally, his DAO tokens are destroyed.
 
-In order to find the address of the new DAO, one can use the `getNewDAOAdress` function, which takes the `proposalID` as input parameter and returns the new address.
+In order to find the address of the new DAO, one can use the `getNewDAOAddress` function, which takes the `proposalID` as input parameter and returns the new address.
 
 The new DAO which has been created will now go through the same 27 day creation period as the original DAO. This is the time for every token holder who has voted on the proposal to join the new DAO by calling `splitDAO`.
 
